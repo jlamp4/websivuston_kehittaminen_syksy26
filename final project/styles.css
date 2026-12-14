@@ -40,7 +40,7 @@
         height: 100px;
         background-color: rgb(183, 189, 255);
         position: relative;
-        animation: move 7s infinite alternate;
+        animation: move 15s infinite alternate;
     }
     @keyframes move {
         from {
@@ -71,7 +71,7 @@
         height: 100px;
         background-color: rgb(186, 192, 255);
         position: relative;
-        animation: move 7s infinite alternate;
+        animation: move 15s infinite alternate;
     }
     @keyframes move {
         from {
