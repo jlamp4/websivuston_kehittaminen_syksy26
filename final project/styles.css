@@ -1,0 +1,49 @@
+    p { 
+      color: black
+    }
+    body {
+      background-color: rgb(205, 233, 255);
+    }
+    h1 {
+        font-size: 2em;
+        color: rgb(4, 30, 60);
+    }
+    h2 {
+        color: rgb(7, 14, 138);
+    }
+    h3 {
+        color: rgb(29, 54, 117);
+    }
+    .content-box {
+        padding: 10px;
+        margin: 10px;
+        background-color: rgb(116, 116, 245);
+        border: 2px solid #143b5d;
+        text-align: center;
+    }
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+    .grid-item {
+        background-color: rgb(144, 144, 236);
+        border: 2px solid #296091;
+        padding: 10px;
+        text-align: center;
+    }
+     .animation-box {
+        width: 100px;
+        height: 100px;
+        background-color: rgb(150, 194, 255);
+        position: relative;
+        animation: move 7s infinite alternate;
+    }
+    @keyframes move {
+        from {
+            left: 300px;
+        }
+        to {
+            left: 950px;
+        }
+    }
