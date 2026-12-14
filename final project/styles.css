@@ -92,7 +92,28 @@
         }
     }
     .flex-container {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .quote {
+        position: relative;
+        text-align: center;
+        padding-left: 20px;
+        font-style: italic;
+    }
+    .quote::before {
+        content: '"';
+        font-size: 40px;
+        position: relative;
+        left: 0;
+        top: 0;
+        color: rgb(3, 3, 76);
+    }
+    .card {
+        filter: drop-shadow(5px 5px 5px rgb(41, 0, 146));
+        transition: filter 0.3s ease;
+    }
+    .card:hover {
+        filter: drop-shadow(10px 10px 10px rgb(129, 80, 255));
     }
