@@ -35,10 +35,10 @@
         padding: 10px;
         text-align: center;
     }
-     .responsive-box1 {
-        width: 100px;
+     .responsive-box {
+        width: 150px;
         height: 100px;
-        background-color: rgb(183, 189, 255);
+        background-color: rgb(170, 205, 255);
         position: relative;
         animation: move 15s infinite alternate;
     }
@@ -51,12 +51,12 @@
         }
     }
     @media (max-width: 600px) {
-    .responsive-box1 {
+    .responsive-box {
         background-color: rgb(183, 189, 255);
         }
     }
     @media (min-width: 601px) {
-    .responsive-box1 {
+    .responsive-box {
         background-color: rgb(82, 154, 255);
         }
     }
@@ -65,31 +65,6 @@
     }
     .pseudo-list li:nth-child(even) {
         background-color: rgb(231, 233, 255);
-    }
-    .responsive-box2 {
-        width: 100px;
-        height: 100px;
-        background-color: rgb(186, 192, 255);
-        position: relative;
-        animation: move 15s infinite alternate;
-    }
-    @keyframes move {
-        from {
-            left: 5%;
-        }
-        to {
-            left: 87%;
-        }
-    }
-    @media (max-width: 600px) {
-    .responsive-box2 {
-        background-color: rgb(210, 210, 255);
-        }
-    }
-    @media (min-width: 601px) {
-    .responsive-box2 {
-        background-color: rgb(82, 154, 255);
-        }
     }
     .flex-container {
         display: flex;
@@ -111,6 +86,9 @@
         color: rgb(3, 3, 76);
     }
     .card {
+        text-align: center;
+        float: left;
+        margin: 10px;
         filter: drop-shadow(5px 5px 5px rgb(41, 0, 146));
         transition: filter 0.3s ease;
     }
