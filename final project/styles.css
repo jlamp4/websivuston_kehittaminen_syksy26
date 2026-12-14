@@ -17,6 +17,9 @@
     h3 {
         color: rgb(29, 54, 117);
     }
+    p {
+        padding: 20px;
+    }
     .content-box {
         padding: 10px;
         margin: 10px;
